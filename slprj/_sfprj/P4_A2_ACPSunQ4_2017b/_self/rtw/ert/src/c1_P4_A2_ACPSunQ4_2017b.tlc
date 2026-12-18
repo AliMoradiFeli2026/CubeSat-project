@@ -1,0 +1,48 @@
+%implements "chartSource" "C"
+%function ChartConfig(block, system) void
+  %createrecord chartConfiguration { ...
+          executeAtInitialization  0 ...
+  }
+  %return chartConfiguration
+%endfunction
+%function ChartDataMap(block, system) void
+  %createrecord ChartDataElements {\
+    NumChartData   4 \
+    ChartDataDefaults {\
+      RecordType   "ChartData"\
+      Dimensions   []\
+      IsTestPoint  0\
+    }\
+    ChartData {\
+      Name         "i"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "P4_A2_ACPSunQ4_2017b:204:52-53"\
+    }\
+    ChartData {\
+      Name         "data"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "P4_A2_ACPSunQ4_2017b:204:54-58"\
+      Dimensions   [11]\
+    }\
+    ChartData {\
+      Name         "hflag"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "P4_A2_ACPSunQ4_2017b:204:59-64"\
+    }\
+    ChartData {\
+      Name         "data_out"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "P4_A2_ACPSunQ4_2017b:204:65-73"\
+      Dimensions   [11]\
+    }\
+  }
+  %return ChartDataElements
+%endfunction
